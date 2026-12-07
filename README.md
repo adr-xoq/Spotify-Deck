@@ -32,3 +32,4 @@ This board has touchscreen, along with Bluetooth and WIFI, which cancels out any
 
 <h2>Note:</h2>
 Please note that the 3d files of the board are open-source assets taken from GrabCAD and not designed by me
+https://cad.onshape.com/documents/7b3b04f41dfa361aeeab9ab1/w/03aa395529ee3a9366eef4b5/e/e6dc97d52478a010d596b4d5?renderMode=0&uiState=6b168b4ee680dd0208f2a5cc
