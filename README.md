@@ -30,15 +30,5 @@ This board has touchscreen, along with Bluetooth and WIFI, which cancels out any
 - TJpg_Decoder
 - WiFiManager
 
-<h3>Github repo format:</h3>  
-
-```text
-Firmware/
-└── Spotify-Deck/
-    ├── Spotify-Deck.ino
-    ├── JOURNAL.md
-    ├── LICENSE
-    ├── README.md
-    └── bom.csv
-```
-
+<h2>Note:</h2>
+Please note that the 3d files of the board are open-source assets taken from GrabCAD and not designed by me
